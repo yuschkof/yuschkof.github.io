@@ -1,0 +1,141 @@
+Словарные данные игры «Буквально»
+
+Русский Викисловарь, авторы статей и участники проекта
+https://ru.wiktionary.org/
+Истории правок находятся на страницах исходных лемм:
+https://ru.wiktionary.org/wiki/<исходная лемма>
+
+Машиночитаемая выгрузка Kaikki.org / Wiktextract (Tatu Ylönen)
+https://kaikki.org/ruwiktionary/rawdata.html
+Дамп Викисловаря от 2026-11-01, извлечение от 2026-11-02.
+
+Английский Викисловарь, авторы статей и участники проекта
+https://en.wiktionary.org/
+Истории правок находятся на страницах исходных лемм:
+https://en.wiktionary.org/wiki/<исходная лемма>
+Русские статьи из выгрузки Kaikki.org / Wiktextract (Tatu Ylönen)
+https://kaikki.org/dictionary/Russian/
+Дамп Викисловаря от 2026-10-01, извлечение от 2026-10-30.
+
+Изменения для игры: отбор лемм, нормализация ё → е, удаление повторов,
+сортировка и объединение с другими словарными данными.
+CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+
+OpenCorpora, морфологический словарь, ревизия 417150
+https://opencorpora.org/
+CC BY-SA 3.0: https://creativecommons.org/licenses/by-sa/3.0/
+Объединённые nouns.txt, nouns_rare.txt и производный level_bonus_anagrams.txt:
+CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+
+FrequencyWords / OpenSubtitles 2018, частоты для отбора nouns_known.txt
+https://github.com/hermitdave/FrequencyWords
+CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+
+Harrix/Russian-Nouns
+https://github.com/Harrix/Russian-Nouns
+
+The MIT License
+
+Copyright © 2018-present Sergienko Anton
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Дополнение DICT-002, редакционная версия 3 от 05.12.2026
+
+Производные списки nouns_rare.txt, level_bonus_anagrams.txt и lexical-base.txt:
+Creative Commons Attribution-ShareAlike 4.0 International.
+https://creativecommons.org/licenses/by-sa/4.0/
+https://creativecommons.org/licenses/by-sa/4.0/legalcode
+Составитель редакции: проект «Буквально». Изменения включают извлечение
+и проверку лемм, унификацию регистра и ё/е, объединение, редакционную правку
+и вычисление списка анаграмм, исключённых из генерации уровней.
+
+В. И. Даль, «Толковый словарь живого великорусского языка», три исторических
+издания, дополнения И. А. Бодуэна де Куртенэ к третьему изданию.
+Печатные оригиналы в общественном достоянии. Электронная транскрипция
+и редакционные исправления принадлежат коллективу русской Викитеки.
+https://ru.wikisource.org/wiki/Толковый_словарь_Владимира_Даля
+https://dumps.wikimedia.org/ruwikisource/
+https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use
+Ревизии и ссылки на истории авторов учтены в stage2/results/history-pages.tsv
+и results/dal-revisions.tsv в каталоге tools/dict-002 проекта.
+
+Wikidata, авторы и редакторы лексем. CC0 1.0.
+https://www.wikidata.org/wiki/Wikidata:Licensing
+OpenRussian и участники проекта, nouns, words, words_forms, срез 05.12.2026.
+https://en.openrussian.org/dictionary-data
+https://github.com/Badestrand/russian-dictionary/tree/50e210c4803237779cb562bc1abcea529066031c
+
+UniMorph Russian, авторы проекта и участники Wikipedia. CC BY-SA 3.0.
+https://github.com/unimorph/rus/tree/50dcabfd0a04bd4d187ffb0d5cdd54af94863dec
+https://creativecommons.org/licenses/by-sa/3.0/
+Universal Dependencies, три корпуса CC BY-SA 4.0
+https://github.com/UniversalDependencies/UD_Russian-GSD/tree/71b92ce4c8da2b779450b0297abada721796425f
+Google Russian UD Treebank и участники проекта GSD.
+https://github.com/UniversalDependencies/UD_Russian-Taiga/tree/445ea57e47a3adae3146d0a42d2a8876214f2d20
+Ольга Ляшевская, Ольга Рудина, Наталья Власова, Анна Журавлёва и участники Taiga.
+https://github.com/UniversalDependencies/UD_Old_East_Slavic-RNC/tree/a0a4e8ea5e5775d189b02ef7e9b3d0b7cc6ed1e5
+Ольга Ляшевская, Дмитрий Сичинава и участники исторических корпусов НКРЯ и UD.
+Из корпусов извлечены лексемы и ссылки на места употребления.
+
+BirdNET+ Taxonomy, Cornell Lab of Ornithology и авторы проекта, v0.6-Dec2026.
+CC BY-SA 4.0, отбор части русских общеупотребительных таксономических названий.
+https://birdnet.cornell.edu/taxonomy/about#licensing-and-reuse
+
+FAO. 2026. AGROVOC, Russian labels. Срез 05.12.2026.
+https://www.fao.org/agrovoc/
+https://aims.fao.org/standards/agrovoc/access-agrovoc
+https://creativecommons.org/licenses/by/3.0/igo/
+https://www.fao.org/agrovoc/ru/technical-support
+Выполнены отбор и нормализация меток. Производный словарь составлен
+проектом «Буквально». ФАО его не утверждала. Логотип ФАО не использован.
+
+Русский словарь Hunspell Александра И. Лебедева, LibreOffice ru_RU.
+Изменённая производная версия: флаги использованы как признаки парадигмы,
+извлечены и нормализованы основы, удалены дубликаты и применена фильтрация.
+https://raw.githubusercontent.com/LibreOffice/dictionaries/30dd499a102c930b6386d9b0b44ed13e9d4cf8d2/ru_RU/README_ru_RU.txt
+
+Copyright (c) 1997-2008, Alexander I. Lebedev
+
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions
+are met:
+* Redistributions of source code must retain the above copyright
+  notice, this list of conditions and the following disclaimer.
+* Redistributions in binary form must reproduce the above copyright
+  notice, this list of conditions and the following disclaimer in the
+  documentation and/or other materials provided with the distribution.
+* Modified versions must be clearly marked as such.
+* The name of Alexander I. Lebedev may not be used to endorse or promote
+  products derived from this software without specific prior written
+  permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE
+ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE
+LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR
+CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF
+SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS
+INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN
+CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE)
+ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE
+POSSIBILITY OF SUCH DAMAGE.
